@@ -5,6 +5,26 @@
 직접 문제를 공책에 손으로 풀고, 필요하다면 코드로도 확인합니다.
 단기 기억에 의존하지 않기 위해, 같은 개념은 간격을 두고 공부하고 테스트합니다.
 
+## 최신 기록 — 12/01
+
+**3.2.2 대칭·양의 정부호, 내적의 정의, Example 3.3**
+
+<p>
+  <img src="ch03_analytic-geometry/1201_inner-product-3.png" width="49%">
+  <img src="ch03_analytic-geometry/1201_inner-product-4.png" width="49%">
+</p>
+
+## 전체 기록
+
+**표의 번호를 누르면 해당 날짜의 기록 이미지가 열립니다.**
+
+| 날짜 | 내용 | 기록 |
+|---|---|---|
+| 12/01 | 3.2.2 대칭·양의 정부호, 내적의 정의, Example 3.3 | [1](ch03_analytic-geometry/1201_inner-product-3.png) · [2](ch03_analytic-geometry/1201_inner-product-4.png) |
+| 11/30 | 3.2 점곱, 쌍선형 사상 | [1](ch03_analytic-geometry/1130_inner-product-1.png) · [2](ch03_analytic-geometry/1130_inner-product-2.png) |
+| 11/29 | 3.1 노름 (ℓ1, ℓ2, 세 조건) | [1](ch03_analytic-geometry/1129_norm-1.png) · [2](ch03_analytic-geometry/1129_norm-2.png) |
+| 11/29 | 백지 테스트 1차 | [보기](00_blank-test/round1_1129.md) |
+
 ## 교재
 - Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong,
   *Mathematics for Machine Learning*, Cambridge University Press, 2020.
@@ -18,7 +38,7 @@
 ## 진행
 
 ### 백지 테스트
-- [ ] 1차
+- [x] 1차
 - [ ] 2차 (1차와 비교)
 
 ### 1. 선형대수 (교재 2장)
@@ -29,11 +49,13 @@
 - [ ] 선형 사상
 
 ### 2. 해석 기하 (교재 3장)
-- [x] 노름
-- [ ] 내적, 길이와 거리
-- [ ] 각도와 직교
-- [ ] 정규직교 기저
-- [ ] 사영(projection)
+- [x] 노름 (3.1)
+- [x] 내적 (3.2.1 ~ 3.2.2)
+- [ ] 대칭 양의 정부호 행렬 (3.2.3)
+- [ ] 길이와 거리 (3.3)
+- [ ] 각도와 직교 (3.4)
+- [ ] 정규직교 기저 (3.5)
+- [ ] 사영 (3.8)
 
 ### 3. 행렬 분해 (교재 4장)
 - [ ] 행렬식과 대각합
