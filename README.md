@@ -5,13 +5,13 @@
 직접 문제를 공책에 손으로 풀고, 필요하다면 코드로도 확인합니다.
 단기 기억에 의존하지 않기 위해, 같은 개념은 간격을 두고 공부하고 테스트합니다.
 
-## 최신 기록 — 12/01
+## 최신 기록 — 12/02
 
-**3.2.2 대칭·양의 정부호, 내적의 정의, Example 3.3**
+**3.3 유도된 노름과 거리, 3.4 각도와 직교, 3.5 정규직교 기저와 직교좌표계**
 
 <p>
-  <img src="ch03_analytic-geometry/1201_inner-product-3.png" width="49%">
-  <img src="ch03_analytic-geometry/1201_inner-product-4.png" width="49%">
+  <img src="ch03_analytic-geometry/1202_lengths-distances.png" width="49%">
+  <img src="ch03_analytic-geometry/1202_angles-orthonormal-basis.png" width="49%">
 </p>
 
 ## 전체 기록
@@ -20,6 +20,7 @@
 
 | 날짜 | 내용 | 기록 |
 |---|---|---|
+| 12/02 | 3.3 유도된 노름과 거리, 3.4 각도와 직교, 3.5 정규직교 기저와 직교좌표계 | [1](ch03_analytic-geometry/1202_lengths-distances.png) · [2](ch03_analytic-geometry/1202_angles-orthonormal-basis.png) |
 | 12/01 | 3.2.2 대칭·양의 정부호, 내적의 정의, Example 3.3 | [1](ch03_analytic-geometry/1201_inner-product-3.png) · [2](ch03_analytic-geometry/1201_inner-product-4.png) |
 | 11/30 | 3.2 점곱, 쌍선형 사상 | [1](ch03_analytic-geometry/1130_inner-product-1.png) · [2](ch03_analytic-geometry/1130_inner-product-2.png) |
 | 11/29 | 3.1 노름 (ℓ1, ℓ2, 세 조건) | [1](ch03_analytic-geometry/1129_norm-1.png) · [2](ch03_analytic-geometry/1129_norm-2.png) |
@@ -37,6 +38,8 @@
 
 ## 진행
 
+12/02: 3장 일부를 먼저 공부하던 중, 2장 지식이 필요한 부분을 만나서 넘어가고 추후 보충하기로 함
+
 ### 백지 테스트
 - [x] 1차
 - [ ] 2차 (1차와 비교)
@@ -52,7 +55,7 @@
 - [x] 노름 (3.1)
 - [x] 내적 (3.2.1 ~ 3.2.2)
 - [ ] 대칭 양의 정부호 행렬 (3.2.3)
-- [ ] 길이와 거리 (3.3)
+- [x] 길이와 거리 (3.3)
 - [ ] 각도와 직교 (3.4)
 - [ ] 정규직교 기저 (3.5)
 - [ ] 사영 (3.8)
