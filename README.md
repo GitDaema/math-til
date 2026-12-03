@@ -5,14 +5,9 @@
 직접 문제를 공책에 손으로 풀고, 필요하다면 코드로도 확인합니다.
 단기 기억에 의존하지 않기 위해, 같은 개념은 간격을 두고 공부하고 테스트합니다.
 
-## 최신 기록 — 12/02
+## 최신 기록 — 12/03
 
-**3.3 유도된 노름과 거리, 3.4 각도와 직교, 3.5 정규직교 기저와 직교좌표계**
-
-<p>
-  <img src="ch03_analytic-geometry/1202_lengths-distances.png" width="49%">
-  <img src="ch03_analytic-geometry/1202_angles-orthonormal-basis.png" width="49%">
-</p>
+**백지 테스트 2차 (직교좌표계, 노름, 내적)** [보기](00_blank-test/round2_1203.md)
 
 ## 전체 기록
 
@@ -20,6 +15,7 @@
 
 | 날짜 | 내용 | 기록 |
 |---|---|---|
+| 12/03 | 백지 테스트 2차 (3문항) | [보기](00_blank-test/round2_1203.md) |
 | 12/02 | 3.3 유도된 노름과 거리, 3.4 각도와 직교, 3.5 정규직교 기저와 직교좌표계 | [1](ch03_analytic-geometry/1202_lengths-distances.png) · [2](ch03_analytic-geometry/1202_angles-orthonormal-basis.png) |
 | 12/01 | 3.2.2 대칭·양의 정부호, 내적의 정의, Example 3.3 | [1](ch03_analytic-geometry/1201_inner-product-3.png) · [2](ch03_analytic-geometry/1201_inner-product-4.png) |
 | 11/30 | 3.2 점곱, 쌍선형 사상 | [1](ch03_analytic-geometry/1130_inner-product-1.png) · [2](ch03_analytic-geometry/1130_inner-product-2.png) |
@@ -42,7 +38,7 @@
 
 ### 백지 테스트
 - [x] 1차
-- [ ] 2차 (1차와 비교)
+- [x] 2차 (직교좌표계, 노름, 내적 3문항. 나머지 4문항은 다음 회차)
 
 ### 1. 선형대수 (교재 2장)
 - [ ] 연립일차방정식과 행렬
