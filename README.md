@@ -7,10 +7,10 @@
 
 ## 최신 기록 — 12/04
 
-**2장 도입부: 벡터의 정의**
+**2.1 연립일차방정식의 일반형**
 
 <p>
-  <img src="ch02_linear-algebra/1204_vectors-intro.png" width="49%">
+  <img src="ch02_linear-algebra/1205_linear-systems-1.png" width="49%">
 </p>
 
 ## 전체 기록
@@ -19,6 +19,7 @@
 
 | 날짜 | 내용 | 기록 |
 |---|---|---|
+| 12/05 | 2.1 연립일차방정식의 일반형 | [1](ch02_linear-algebra/1205_linear-systems-1.png) |
 | 12/04 | 2장 도입부: 벡터의 정의 | [1](ch02_linear-algebra/1204_vectors-intro.png) |
 | 12/03 | 백지 테스트 2차 (3문항) | [보기](00_blank-test/round2_1203.md) |
 | 12/02 | 3.3 유도된 노름과 거리, 3.4 각도와 직교, 3.5 정규직교 기저와 직교좌표계 | [1](ch03_analytic-geometry/1202_lengths-distances.png) · [2](ch03_analytic-geometry/1202_angles-orthonormal-basis.png) |
