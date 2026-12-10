@@ -5,12 +5,12 @@
 직접 문제를 공책에 손으로 풀고, 필요하다면 코드로도 확인합니다.
 단기 기억에 의존하지 않기 위해, 같은 개념은 간격을 두고 공부하고 테스트합니다.
 
-## 최신 기록 — 12/04
+## 최신 기록 — 12/10
 
-**2.1 연립일차방정식의 일반형**
+**2.1: 해가 없음, 하나, 무한 (Example 2.2)**
 
 <p>
-  <img src="ch02_linear-algebra/1205_linear-systems-1.png" width="49%">
+  <img src="ch02_linear-algebra/1210_linear-systems-2.png" width="49%">
 </p>
 
 ## 전체 기록
@@ -19,6 +19,7 @@
 
 | 날짜 | 내용 | 기록 |
 |---|---|---|
+| 12/10 | 2.1 해가 없음, 하나, 무한 (Example 2.2) | [1](ch02_linear-algebra/1210_linear-systems-2.png) |
 | 12/05 | 2.1 연립일차방정식의 일반형 | [1](ch02_linear-algebra/1205_linear-systems-1.png) |
 | 12/04 | 2장 도입부: 벡터의 정의 | [1](ch02_linear-algebra/1204_vectors-intro.png) |
 | 12/03 | 백지 테스트 2차 (3문항) | [보기](00_blank-test/round2_1203.md) |
