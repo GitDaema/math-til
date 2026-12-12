@@ -7,11 +7,13 @@
 
 ## 최신 기록 — 12/10
 
-**2.1: 해가 없음, 하나, 무한 (Example 2.2)**
+**5.2, 7.1: 편미분과 그래디언트, 경사하강법**
 
 <p>
-  <img src="ch02_linear-algebra/1210_linear-systems-2.png" width="49%">
+  <img src="ch05_vector-calculus/1212_partial-derivatives-gradient.png" width="49%">
+  <img src="ch07_continuous-optimization/1212_gradient-descent.png" width="49%">
 </p>
+
 
 ## 전체 기록
 
@@ -19,6 +21,7 @@
 
 | 날짜 | 내용 | 기록 |
 |---|---|---|
+| 12/12 | 5.2 편미분과 그래디언트, 7.1 경사하강법 | [1](ch05_vector-calculus/1212_partial-derivatives-gradient.png) · [2](ch07_continuous-optimization/1212_gradient-descent.png) |
 | 12/10 | 2.1 해가 없음, 하나, 무한 (Example 2.2) | [1](ch02_linear-algebra/1210_linear-systems-2.png) |
 | 12/05 | 2.1 연립일차방정식의 일반형 | [1](ch02_linear-algebra/1205_linear-systems-1.png) |
 | 12/04 | 2장 도입부: 벡터의 정의 | [1](ch02_linear-algebra/1204_vectors-intro.png) |
