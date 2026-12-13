@@ -7,11 +7,10 @@
 
 ## 최신 기록 — 12/10
 
-**5.2, 7.1: 편미분과 그래디언트, 경사하강법**
+**푸리에 변환 1: 시간 영역과 주파수 영역**
 
 <p>
-  <img src="ch05_vector-calculus/1212_partial-derivatives-gradient.png" width="49%">
-  <img src="ch07_continuous-optimization/1212_gradient-descent.png" width="49%">
+  <img src="extra_signal-processing\1213_fourier-intro.png" width="49%">
 </p>
 
 
@@ -21,6 +20,7 @@
 
 | 날짜 | 내용 | 기록 |
 |---|---|---|
+| 12/13 | 푸리에 변환 1: 시간 영역과 주파수 영역 | [1](extra_signal-processing\1213_fourier-intro.png) |
 | 12/12 | 5.2 편미분과 그래디언트, 7.1 경사하강법 | [1](ch05_vector-calculus/1212_partial-derivatives-gradient.png) · [2](ch07_continuous-optimization/1212_gradient-descent.png) |
 | 12/10 | 2.1 해가 없음, 하나, 무한 (Example 2.2) | [1](ch02_linear-algebra/1210_linear-systems-2.png) |
 | 12/05 | 2.1 연립일차방정식의 일반형 | [1](ch02_linear-algebra/1205_linear-systems-1.png) |

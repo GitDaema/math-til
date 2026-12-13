@@ -1,0 +1,1 @@
+- B. Osgood, *EE 261 The Fourier Transform and its Applications*, Stanford University (Course Information, "The course at a glance")
