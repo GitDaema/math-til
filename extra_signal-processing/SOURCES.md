@@ -1,1 +1,2 @@
 - B. Osgood, *EE 261 The Fourier Transform and its Applications*, Stanford University (Course Information, "The course at a glance")
+- C. Nikou, Digital Image Processing (E12), Chapter 4: Frequency Filtering slides, University of Ioannina (figures from Gonzalez & Woods)

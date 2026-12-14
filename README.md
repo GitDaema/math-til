@@ -5,12 +5,12 @@
 직접 문제를 공책에 손으로 풀고, 필요하다면 코드로도 확인합니다.
 단기 기억에 의존하지 않기 위해, 같은 개념은 간격을 두고 공부하고 테스트합니다.
 
-## 최신 기록 — 12/10
+## 최신 기록 — 12/14
 
-**푸리에 변환 1: 시간 영역과 주파수 영역**
+**푸리에 변환 2: 이미지의 고주파**
 
 <p>
-  <img src="extra_signal-processing\1213_fourier-intro.png" width="49%">
+  <img src="extra_signal-processing/1214_image-frequency.png" width="49%">
 </p>
 
 
@@ -20,6 +20,7 @@
 
 | 날짜 | 내용 | 기록 |
 |---|---|---|
+| 12/14 | 푸리에 변환 2: 이미지의 고주파 | [1](extra_signal-processing/1214_image-frequency.png) |
 | 12/13 | 푸리에 변환 1: 시간 영역과 주파수 영역 | [1](extra_signal-processing\1213_fourier-intro.png) |
 | 12/12 | 5.2 편미분과 그래디언트, 7.1 경사하강법 | [1](ch05_vector-calculus/1212_partial-derivatives-gradient.png) · [2](ch07_continuous-optimization/1212_gradient-descent.png) |
 | 12/10 | 2.1 해가 없음, 하나, 무한 (Example 2.2) | [1](ch02_linear-algebra/1210_linear-systems-2.png) |
@@ -93,6 +94,6 @@
 - [ ] 복소수와 오일러 공식
 - [ ] 사인파와 주파수
 - [ ] 푸리에 급수
-- [ ] 푸리에 변환
+- [x] 푸리에 변환
 - [ ] 이산 푸리에 변환(DFT)과 FFT
 - [ ] 이미지의 2차원 푸리에 변환
