@@ -7,10 +7,10 @@
 
 ## 최신 기록 — 12/14
 
-**푸리에 변환 2: 이미지의 고주파**
+**4.1: 행렬식과 평행사변형의 넓이, 외적**
 
 <p>
-  <img src="extra_signal-processing/1214_image-frequency.png" width="49%">
+  <img src="ch04_matrix-decompositions/1215_determinant-area-cross-product.png" width="49%">
 </p>
 
 
@@ -20,6 +20,7 @@
 
 | 날짜 | 내용 | 기록 |
 |---|---|---|
+| 12/15 | 4.1 행렬식과 넓이, 외적 | [1](ch04_matrix-decompositions/1215_determinant-area-cross-product.png) |
 | 12/14 | 푸리에 변환 2: 이미지의 고주파 | [1](extra_signal-processing/1214_image-frequency.png) |
 | 12/13 | 푸리에 변환 1: 시간 영역과 주파수 영역 | [1](extra_signal-processing\1213_fourier-intro.png) |
 | 12/12 | 5.2 편미분과 그래디언트, 7.1 경사하강법 | [1](ch05_vector-calculus/1212_partial-derivatives-gradient.png) · [2](ch07_continuous-optimization/1212_gradient-descent.png) |
@@ -66,6 +67,7 @@
 - [ ] 각도와 직교 (3.4)
 - [ ] 정규직교 기저 (3.5)
 - [ ] 사영 (3.8)
+- [x] 외적 (교재 밖 정의, 4.1 행렬식과 연결)
 
 ### 3. 행렬 분해 (교재 4장)
 - [ ] 행렬식과 대각합
